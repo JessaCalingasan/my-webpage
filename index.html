@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jessa Mae D. Calingasan</title>
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Montserrat', sans-serif;
+      scroll-behavior: smooth;
+      margin: 0;
+      padding: 0;
+      background: url('https://consignaconstruction.ph/wp-content/uploads/2023/02/BATSU2.jpg') no-repeat center center fixed;
+      background-size: cover;
+      color: #fff;
+    }
+
+    /* Overlay effect for readability */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.6);
+      z-index: -1;
+    }
+
+    header {
+      text-align: center;
+      padding: 100px 20px 60px;
+    }
+
+    header img.profile-pic {
+      width: 160px;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 20px; /* rounded rectangle */
+      border: 4px solid #fff;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.5);
+      margin-bottom: 20px;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      animation: fadeDown 1.5s ease-in-out;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      animation: fadeUp 2s ease-in-out;
+      max-width: 800px;
+      margin: 10px auto 0;
+    }
+
+    /* Homepage Buttons */
+    .home-btn {
+      background: white;
+      color: #185a9d;
+      text-decoration: none;
+      font-weight: 600;
+      width: 120px;
+      height: 120px;
+      border-radius: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      transition: transform 0.3s ease, background 0.3s, color 0.3s;
+      border: none;
+      cursor: pointer;
+      text-align: center;
+      opacity: 0;
+      transform: scale(0.8);
+    }
+    .home-btn i {
+      font-size: 26px;
+      margin-bottom: 5px;
+    }
+    .home-btn:hover {
+      transform: translateY(-8px) scale(1.05);
+      background: #ffc107;
+      color: white;
+    }
+    .home-btn.show {
+      opacity: 1;
+      transform: scale(1);
+      animation: bounceIn 0.8s ease;
+    }
+
+    /* Sections */
+    section {
+      padding: 60px 20px;
+      background: rgba(255,255,255,0.1);
+      border-radius: 15px;
+      margin: 20px;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      font-weight: 700;
+    }
+
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: all 1s ease-in-out;
+    }
+    .fade-in.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Animations */
+    @keyframes fadeDown {
+      from { opacity: 0; transform: translateY(-30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes bounceIn {
+      0% { transform: scale(0.5); opacity: 0; }
+      60% { transform: scale(1.1); opacity: 1; }
+      100% { transform: scale(1); }
+    }
+
+    footer {
+      background: rgba(0,0,0,0.85);
+      color: #bbb;
+      text-align: center;
+      padding: 15px;
+      font-size: 0.9rem;
+      margin-top: 30px;
+      border-top: 1px solid rgba(255,255,255,0.1);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="fade-in">
+    <img src="https://i.pinimg.com/736x/cb/4a/b7/cb4ab7f463eb4e6470f7b852ae5187d4.jpg" alt="Profile Picture" class="profile-pic">
+    <h1>Welcome to my Webpage!</h1>
+    <p>
+      Hi! I'm <strong>Jessa Mae D. Calingasan</strong>, a passionate 3rd year IT student from 
+      Batangas State University - Lipa Campus. This is my personal webpage where you can explore my background, skills, and future aspirations. 🌟
+    </p>
+
+    <!-- HOMEPAGE BUTTONS -->
+    <div class="d-flex flex-wrap justify-content-center gap-3 mt-4">
+      <a href="#about" class="home-btn"><i class="fa-regular fa-circle-user"></i><br>About Me</a>
+      <a href="#skills" class="home-btn"><i class="fa-regular fa-star"></i><br>Skills</a>
+      <a href="#goals" class="home-btn"><i class="fa-regular fa-compass"></i><br>Goals</a>
+      <a href="#contact" class="home-btn"><i class="fa-regular fa-envelope"></i><br>Contact</a>
+    </div>
+  </header>
+
+  <!-- ABOUT -->
+  <section id="about" class="container fade-in">
+    <h2><i class="fa-regular fa-circle-user"></i> About Me</h2>
+    <p><strong>Name:</strong> Jessa Mae D. Calingasan</p>
+    <p><strong>Year & School:</strong> 3rd Year Student, Batangas State University - Lipa Campus</p>
+    <p><strong>Course:</strong> Bachelor of Science in Information Technology major in Service Management</p>
+    <p><strong>Address:</strong> Kayumanggi, Lipa City</p>
+    <p><strong>Hobbies:</strong> Drawing and playing with my niece</p>
+    <p>
+      I am a dreamer and a doer who believes that small steps can lead to big achievements. Beyond my studies, 
+      I love expressing myself through art and cherishing time with my loved ones.  
+      I value positivity, creativity, and continuous growth, because for me, success is not just about reaching goals 
+      but also about enjoying the journey and inspiring others along the way.
+    </p>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="container fade-in">
+    <h2><i class="fa-regular fa-star"></i> Skills</h2>
+    <ul>
+      <li>Basic knowledge in HTML, CSS, and JavaScript</li>
+      <li>Team collaboration and communication</li>
+      <li>Creative problem-solving</li>
+      <li>Artistic drawing and design</li>
+    </ul>
+  </section>
+
+  <!-- GOALS -->
+  <section id="goals" class="container fade-in">
+    <h2><i class="fa-regular fa-compass"></i> Future Goals</h2>
+    <ul>
+      <li>To become a skilled IT professional with expertise in service management</li>
+      <li>To work in a company where I can apply my skills and contribute to meaningful projects</li>
+      <li>To continuously learn and adapt to new technologies</li>
+    </ul>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="container fade-in">
+    <h2><i class="fa-regular fa-envelope"></i> Contact</h2>
+    <p><strong>Phone:</strong> 0930 863 5723</p>
+    <p><strong>Email:</strong> jessamaecalingasan942@gmail.com</p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 Jessa Mae D. Calingasan | All Rights Reserved</p>
+  </footer>
+
+  <!-- SCRIPT -->
+  <script>
+    // Animate homepage buttons on load
+    window.addEventListener("load", () => {
+      const buttons = document.querySelectorAll(".home-btn");
+      buttons.forEach((btn, index) => {
+        setTimeout(() => {
+          btn.classList.add("show");
+        }, index * 200); // stagger effect
+      });
+    });
+
+    // Fade-in on scroll
+    const faders = document.querySelectorAll(".fade-in");
+    window.addEventListener("scroll", () => {
+      faders.forEach(fader => {
+        const rect = fader.getBoundingClientRect();
+        if (rect.top < window.innerHeight - 100) {
+          fader.classList.add("show");
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
